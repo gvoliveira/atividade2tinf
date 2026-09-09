@@ -1,4 +1,4 @@
-#  Agregador de Links (Linktree Clone)
+#  Agregador de Links - Página única
 
 > Projeto desenvolvido como atividade prática para recriar uma página agregadora de links (estilo *Linktree*), utilizando HTML semântico e estilização moderna.
 
@@ -20,7 +20,7 @@ O objetivo desta atividade foi reproduzir uma página de links centralizada ("Li
 ##  Tecnologias Utilizadas
 
 - **HTML5**: Estruturação semântica da página.
-- **CSS3**: Estilização, layout (Flexbox).
+- **CSS3**: Estilização, layout (usando Flexbox).
 
 ---
 
